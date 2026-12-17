@@ -1,0 +1,14 @@
+name = "nabeesmail"
+main = "worker.mjs"
+compatibility_date = "2026-12-01"
+account_id = "94d157195bfc9c7f4498cac5690b4090"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "nabeesmail"
+database_id = "c832e8d5-0139-4ed7-a59a-219d70f0110d"
+
+[triggers]
+crons = ["0 * * * *"]
+
+# routes + email routing are provisioned once (see README) and survive deploys
